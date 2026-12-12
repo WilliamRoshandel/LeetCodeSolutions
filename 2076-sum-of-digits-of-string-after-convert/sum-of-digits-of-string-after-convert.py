@@ -7,7 +7,6 @@ class Solution(object):
         """
         count = 0
         digits = []
-        #result = 0
 
         for i in range(len(s)):
             num = ord(s[i]) - ord('a') + 1
