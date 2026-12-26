@@ -4,7 +4,4 @@ class Solution(object):
         :type nums: List[int]
         :rtype: List[int]
         """
-        ans = []
-        ans.extend(nums[0:])
-        ans.extend(nums[0:])
-        return ans
+        return nums + nums
