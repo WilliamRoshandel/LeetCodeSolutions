@@ -7,9 +7,9 @@ class Solution(object):
         result = []
 
         for bulb in bulbs:
-            if bulb not in result:
-                result.append(bulb)
-            else:
+            if bulb in result:
                 result.remove(bulb)
+            else:
+                result.append(bulb)
         
         return sorted(result)
