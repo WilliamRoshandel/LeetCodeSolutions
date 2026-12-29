@@ -2,9 +2,13 @@ class Solution(object):
     def kidsWithCandies(self, candies, extraCandies):
 
         result = []
-        maxVal = max(candies)
+        maxCandies = max(candies)
 
-        for candy in candies:
-            result.append(candy + extraCandies >= maxVal)
+        for c in candies:
+            if c + extraCandies >= maxCandies:
+                result.append(True)
+            else:
+                result.append(False)
+
         return result
         
