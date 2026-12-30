@@ -5,19 +5,19 @@ class Solution(object):
         :rtype: str
         """
         vowels = 'aeiouAEIOU'
-        reversedVowels = []
-        for char in s:
-            if char in vowels:
-                reversedVowels.append(char)
-        
-        reversedVowels = reversedVowels[::-1]
+        vowelBank = []
 
-        s = list(s)
-        j = 0
         for i in range(len(s)):
             if s[i] in vowels:
-                s[i] = reversedVowels[j]
-                j += 1
+                vowelBank.append(s[i])
+
+        vowelBank = vowelBank[::-1]
+        s = list(s)
+        x = 0
+
+        for i in range(len(s)):
+            if s[i] in vowels:
+                s[i] = vowelBank[x]
+                x += 1
         
-        return "".join(s)
-        
+        return ''.join(s)
