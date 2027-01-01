@@ -4,12 +4,5 @@ class Solution(object):
         :type s: str
         :rtype: str
         """
-        words = s.split()
+        return " ".join(s.split()[::-1])
         
-        # Reverse the list of words
-        reversed_words = words[::-1]
-        
-        # Join the reversed words with spaces
-        reversed_string = ' '.join(reversed_words)
-        
-        return reversed_string
